@@ -1,7 +1,7 @@
 import streamlit as st
 import pickle
 import numpy as np
-
+import os
 # Load trained model
 model = pickle.load(open("titanic_model.pkl","rb"))
 
